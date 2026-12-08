@@ -1,4 +1,4 @@
-package w1oop;
+package w1;
 
 public class q3 {
     public static void main(String[] args) {

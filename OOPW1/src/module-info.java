@@ -4,5 +4,5 @@
 /**
  * 
  */
-module w1oop {
+module OOPW1 {
 }
